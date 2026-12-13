@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/books/", "destination": "https://gutendex.com/books/" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
